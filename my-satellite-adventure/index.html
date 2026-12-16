@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b49">
+  <meta name="description" content="My Satellite Adventure is a colorful space-science game for young explorers.">
+  <title>My Satellite Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="My Satellite Adventure home" id="homeLink"><span
+          class="brand-icon">✦</span> MY SATELLITE ADVENTURE</a>
+      <div class="top-actions">
+        <div class="progress-wrap" aria-label="Mission progress"><span id="progressText">Mission 0 of 7</span>
+          <div class="progress-track">
+            <div id="progressFill"></div>
+          </div>
+        </div>
+        <div class="score-wrap" aria-label="Main game score">
+          <span id="scoreText">0 points</span>
+          <span id="pointReward" class="point-reward" aria-live="polite"></span>
+        </div>
+        <button class="sound-button" id="soundButton" type="button" aria-pressed="false" title="Toggle sound effects">🔈
+          Sound off</button>
+      </div>
+    </header>
+
+    <section class="game-panel" aria-live="polite">
+      <div class="scene-wrap"><canvas id="gameCanvas" width="960" height="390"
+          aria-label="Illustrated space adventure scene"></canvas></div>
+      <section class="content-panel">
+        <div class="guide-row">
+          <div class="bot-avatar" aria-hidden="true">🤖</div>
+          <div class="guide-bubble">
+            <p class="guide-name">BEEP THE SPACE ROBOT</p>
+            <p id="guideText">Welcome, Engineer! Earth needs your help.</p>
+          </div>
+        </div>
+        <div id="screenContent" class="screen-content"></div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+      </section>
+    </section>
+    <footer><span>🚀 Explore • Experiment • Learn</span><span>Made for curious space explorers</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+
+</html>
